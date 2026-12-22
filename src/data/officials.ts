@@ -17,9 +17,9 @@ const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}
 
 export const commissioners: Official[] = [
   {name: 'Robert Reives Sr.', role: 'Chair, District 1', photo: reives, contact: roster, termExpires: 2030},
-  {name: 'Mark Lovick', role: 'Vice Chair', photo: lovick, contact: roster},
+  {name: 'Mark Lovick', role: 'Vice Chair', photo: lovick, contact: roster, termExpires: 2028},
   {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster, termExpires: 2030},
-  {name: 'Bob Joyce', role: 'At-large', photo: joyce, contact: roster},
+  {name: 'Bob Joyce', role: 'At-large', photo: joyce, contact: roster, termExpires: 2028},
 ];
 
 export const council: Official[] = [
