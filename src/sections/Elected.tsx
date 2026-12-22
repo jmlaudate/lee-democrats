@@ -1,3 +1,4 @@
+import {Button} from '@astryxdesign/core/Button';
 import {Grid} from '@astryxdesign/core/Grid';
 import {Link} from '@astryxdesign/core/Link';
 import {HStack, VStack} from '@astryxdesign/core/Stack';
@@ -5,6 +6,7 @@ import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
 import {SeatMap} from '../SeatMap';
 import {commissioners, council, type Official} from '../data/officials';
+import {site} from '../data/site';
 
 const portrait = {width: '100%', aspectRatio: '7 / 8', objectFit: 'cover', borderRadius: 'var(--radius-container)'} as const;
 
@@ -24,6 +26,23 @@ function Person({person}: {person: Official}) {
           <Link href={person.contact} label={`Contact ${person.name}`} hasUnderline target="_blank" rel="noopener">
             Contact
           </Link>
+        )}
+        {person.isRecruiting && (
+          <Button
+            label="Interested in Running for this Seat?"
+            aria-label={`Interested in Running for this Seat? ${person.role.split(',')[0]}, held by ${person.name}`}
+            variant="primary"
+            href={site.contact}
+            target="_blank"
+            rel="noopener"
+            style={{
+              height: 'auto',
+              whiteSpace: 'normal',
+              textAlign: 'center',
+              paddingBlock: 'var(--spacing-2)',
+              marginBlockStart: 'var(--spacing-2)',
+            }}
+          />
         )}
       </VStack>
     </Grid>
