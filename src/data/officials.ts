@@ -1,4 +1,7 @@
 import akinosho from '../assets/akinosho.jpg';
+import buckels from '../assets/buckels.jpg';
+import dabbs from '../assets/dabbs.jpg';
+import ferguson from '../assets/ferguson.jpg';
 import joyce from '../assets/joyce.jpg';
 import laudate from '../assets/laudate.jpg';
 import lovick from '../assets/lovick.jpg';
@@ -21,10 +24,10 @@ export const commissioners: Official[] = [
 
 export const council: Official[] = [
   {name: 'Rebecca Wyhof Salmon', role: 'Mayor', photo: salmon, contact: city(85)},
-  {name: 'Byron Buckels', role: 'Mayor Pro Tem, Ward 4', contact: 'https://www.sanfordnc.net/313/City-Council'},
+  {name: 'Byron Buckels', role: 'Mayor Pro Tem, Ward 4', photo: buckels, contact: 'https://www.sanfordnc.net/313/City-Council'},
   {name: 'Linda Rhodes', role: 'At-large', photo: rhodes, contact: city(171)},
-  {name: 'Walter Ferguson', role: 'At-large', contact: city(79)},
+  {name: 'Walter Ferguson', role: 'At-large', photo: ferguson, contact: city(79)},
   {name: 'Mark Akinosho', role: 'Ward 1', photo: akinosho, contact: city(170)},
   {name: 'Chris Petty', role: 'Ward 3', photo: petty, contact: city(83)},
-  {name: 'Jean Dabbs', role: 'Ward 5', contact: city(177)},
+  {name: 'Jean Dabbs', role: 'Ward 5', photo: dabbs, contact: city(177)},
 ];
