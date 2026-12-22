@@ -19,11 +19,6 @@ export function Events() {
             Party meetings and get-togethers are the easiest way to get involved. Come say hello and
             find out what we’re working on.
           </Text>
-          {upcoming.some(event => event.isSample) && (
-            <Text as="p" type="supporting" color="secondary">
-              Events marked “Sample” are placeholders, to be replaced with yours.
-            </Text>
-          )}
         </VStack>
         <VStack gap={5}>
           {upcoming.length === 0 && (
@@ -40,7 +35,7 @@ export function Events() {
                 <VStack gap={1}>
                   <Heading level={3}>{event.title}</Heading>
                   <Text>{formatDate(event.date, {weekday: 'long'})}, {event.time}</Text>
-                  <Text color="secondary">{event.isSample ? `Sample: ${event.place}` : event.place}</Text>
+                  <Text color="secondary">{event.place}</Text>
                 </VStack>
               </HStack>
             </VStack>
