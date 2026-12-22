@@ -14,7 +14,7 @@ export function Platform() {
     <Band id="platform" variant="navy">
       <Grid columns={{minWidth: 320, max: 2}} gap={8} align="end">
         <Heading level={2} color="inherit" textWrap="balance">
-          The American Dream should be open to everyone here
+          The American Dream should be open to everyone.
         </Heading>
         <VStack gap={4} hAlign="start">
           <Text as="p" size="lg" color="inherit">
