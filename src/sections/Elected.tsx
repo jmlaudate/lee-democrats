@@ -28,6 +28,7 @@ function Person({person}: {person: Official}) {
       <VStack gap={0.5}>
         <Heading level={3} accessibilityLevel={4}>{person.name}</Heading>
         <Text color="secondary">{person.role}</Text>
+        {person.termExpires && <Text color="secondary">Term expires {person.termExpires}</Text>}
         <Link href={person.contact} label={`Contact ${person.name}`} hasUnderline target="_blank" rel="noopener">
           Contact
         </Link>
