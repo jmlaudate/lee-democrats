@@ -1,4 +1,6 @@
 import district1 from '../assets/district-1.png';
+import district2 from '../assets/district-2.png';
+import district3 from '../assets/district-3.png';
 import district4 from '../assets/district-4.png';
 import county from '../assets/district-at-large.png';
 import ward1 from '../assets/ward-1.png';
@@ -34,6 +36,8 @@ const ward = (number: number, image: string): SeatMapProps => ({
 
 export const maps = {
   district1: district(1, district1),
+  district2: district(2, district2),
+  district3: district(3, district3),
   district4: district(4, district4),
   county: {title: 'At-large seats', area: 'all of Lee County', image: county, source: countySource},
   ward1: ward(1, ward1),

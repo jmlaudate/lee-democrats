@@ -22,6 +22,9 @@ export const commissioners: Official[] = [
   {name: 'Mark Lovick', role: 'Vice Chair, At-large', photo: lovick, contact: roster, termExpires: 2028, map: maps.county},
   {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster, termExpires: 2030, map: maps.district4},
   {name: 'Bob Joyce', role: 'At-large', photo: joyce, contact: roster, termExpires: 2028, map: maps.county},
+  {name: 'Samantha Martin', role: 'At-large, Republican', contact: roster, termExpires: 2028, map: maps.county, isOtherParty: true},
+  {name: 'Kirk Smith', role: 'District 2, Republican', contact: roster, termExpires: 2030, map: maps.district2, isOtherParty: true},
+  {name: 'Andre Knecht', role: 'District 3, Republican', contact: roster, termExpires: 2030, map: maps.district3, isOtherParty: true},
 ];
 
 export const council: Official[] = [
