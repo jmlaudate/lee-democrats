@@ -4,7 +4,7 @@ import {Link} from '@astryxdesign/core/Link';
 import {VStack} from '@astryxdesign/core/Stack';
 import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
-import {voterLinks} from '../data/site';
+import {nextElection, voterLinks} from '../data/site';
 
 export function Vote() {
   return (
@@ -21,6 +21,10 @@ export function Vote() {
           </VStack>
         ))}
       </Grid>
+      <VStack gap={2}>
+        <Heading level={3} color="inherit">Next Election</Heading>
+        <Text as="p" size="lg" color="inherit">{nextElection}</Text>
+      </VStack>
       <Text as="p" color="inherit">
         Questions about voting in Lee County? The Board of Elections is at 1503 Elm Street, Sanford.{' '}
         <Link href="https://leecountync.gov/departments/elections" color="inherit" hasUnderline target="_blank" rel="noopener">
