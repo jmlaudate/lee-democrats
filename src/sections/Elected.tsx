@@ -4,7 +4,7 @@ import {Link} from '@astryxdesign/core/Link';
 import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
-import {DistrictMap} from '../DistrictMap';
+import {SeatMap} from '../SeatMap';
 import {commissioners, council, type Official} from '../data/officials';
 
 const portrait = {width: '100%', aspectRatio: '7 / 8', objectFit: 'cover', borderRadius: 'var(--radius-container)'} as const;
@@ -30,7 +30,7 @@ function Person({person}: {person: Official}) {
         <Heading level={3} accessibilityLevel={4}>{person.name}</Heading>
         <HStack gap={1} vAlign="center">
           <Text color="secondary">{person.role}</Text>
-          {person.districtMap && <DistrictMap {...person.districtMap} />}
+          {person.map && <SeatMap {...person.map} />}
         </HStack>
         {person.termExpires && <Text color="secondary">Term expires {person.termExpires}</Text>}
         <Link href={person.contact} label={`Contact ${person.name}`} hasUnderline target="_blank" rel="noopener">
