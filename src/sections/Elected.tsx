@@ -8,11 +8,12 @@ import {commissioners, council, type Official} from '../data/officials';
 
 const portrait = {width: '100%', aspectRatio: '7 / 8', objectFit: 'cover', borderRadius: 'var(--radius-container)'} as const;
 
+/** Spans a photo row and a text row of the group's grid, so names line up even beside someone without a photo. */
 function Person({person}: {person: Official}) {
   return (
-    <VStack gap={3}>
+    <Grid style={{gridRow: 'span 2', gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: 'subgrid', rowGap: 'inherit'}}>
       {person.photo && <img src={person.photo} alt={person.name} loading="lazy" style={portrait} />}
-      <VStack gap={0.5}>
+      <VStack gap={0.5} style={{gridRow: 2, paddingBlockEnd: 'var(--spacing-5)'}}>
         <Heading level={3} accessibilityLevel={4}>{person.name}</Heading>
         <HStack gap={1} vAlign="center">
           <Text color="secondary">{person.role}</Text>
@@ -25,31 +26,21 @@ function Person({person}: {person: Official}) {
           </Link>
         )}
       </VStack>
-    </VStack>
-  );
-}
-
-function People({people}: {people: Official[]}) {
-  return (
-    <Grid
-      columns={4}
-      columnGap={4}
-      rowGap={8}
-      style={{gridTemplateColumns: 'repeat(auto-fill, minmax(max(9.5rem, 21%), 1fr))'}}>
-      {people.map(person => <Person key={person.name} person={person} />)}
     </Grid>
   );
 }
 
 function Group({title, people}: {title: string; people: Official[]}) {
-  const withoutPhoto = people.filter(person => !person.photo);
   return (
     <VStack gap={5}>
       <Heading level={3}>{title}</Heading>
-      <VStack gap={8}>
-        <People people={people.filter(person => person.photo)} />
-        {withoutPhoto.length > 0 && <People people={withoutPhoto} />}
-      </VStack>
+      <Grid
+        columns={4}
+        columnGap={4}
+        rowGap={3}
+        style={{gridTemplateColumns: 'repeat(auto-fill, minmax(max(9.5rem, 21%), 1fr))'}}>
+        {people.map(person => <Person key={person.name} person={person} />)}
+      </Grid>
     </VStack>
   );
 }

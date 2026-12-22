@@ -12,7 +12,7 @@ import salmon from '../assets/salmon.jpg';
 import type {SeatMapProps} from '../SeatMap';
 import {maps} from './maps';
 
-export type Official = {name: string; role: string; /** People without a photo are listed below the others as text. */ photo?: string; /** Leave out to hide the contact link. */ contact?: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number; /** The seat's area and its highlighted map, for the map pop-up. */ map?: SeatMapProps};
+export type Official = {name: string; role: string; /** People without a photo are listed as text. */ photo?: string; /** Leave out to hide the contact link. */ contact?: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number; /** The seat's area and its highlighted map, for the map pop-up. */ map?: SeatMapProps};
 
 const roster = 'https://leecountync.gov/government/board_of_commissions/comm_roster.php';
 const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}`;
