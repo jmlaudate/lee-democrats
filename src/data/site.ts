@@ -4,8 +4,6 @@ export const site = {
   city: 'Sanford, NC 27330',
   mail: 'PO Box 5011, Sanford, NC 27331',
   phone: '919.718.4914',
-  /** The current site's form. Point this at the new site's own form before that site is replaced. */
-  contact: 'https://leedemocrats.net/contact-us/',
   donate: 'https://secure.actblue.com/donate/lee-county-democratic-party-2',
   facebook: 'https://www.facebook.com/leedemocrats',
   instagram: 'https://www.instagram.com/leecountydemocrats',
