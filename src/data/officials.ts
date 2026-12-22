@@ -12,7 +12,7 @@ import salmon from '../assets/salmon.jpg';
 import type {SeatMapProps} from '../SeatMap';
 import {maps} from './maps';
 
-export type Official = {name: string; role: string; photo?: string; contact: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number; /** The seat's area and its highlighted map, for the map pop-up. */ map?: SeatMapProps};
+export type Official = {name: string; role: string; photo?: string; contact: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number; /** The seat's area and its highlighted map, for the map pop-up. */ map?: SeatMapProps; /** Shows a smaller red box in place of a photo. */ isOtherParty?: boolean};
 
 const roster = 'https://leecountync.gov/government/board_of_commissions/comm_roster.php';
 const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}`;
@@ -32,4 +32,5 @@ export const council: Official[] = [
   {name: 'Mark Akinosho', role: 'Ward 1', photo: akinosho, contact: city(170), termExpires: 2029, map: maps.ward1},
   {name: 'Chris Petty', role: 'Ward 3', photo: petty, contact: city(83), termExpires: 2029, map: maps.ward3},
   {name: 'Jean Dabbs', role: 'Ward 5', photo: dabbs, contact: city(177), termExpires: 2027, map: maps.ward5},
+  {name: 'Charles Taylor', role: 'Ward 2, Republican', contact: city(82), termExpires: 2027, map: maps.ward2, isOtherParty: true},
 ];

@@ -2,6 +2,7 @@ import district1 from '../assets/district-1.png';
 import district4 from '../assets/district-4.png';
 import county from '../assets/district-at-large.png';
 import ward1 from '../assets/ward-1.png';
+import ward2 from '../assets/ward-2.png';
 import ward3 from '../assets/ward-3.png';
 import ward4 from '../assets/ward-4.png';
 import ward5 from '../assets/ward-5.png';
@@ -36,6 +37,7 @@ export const maps = {
   district4: district(4, district4),
   county: {title: 'At-large seats', area: 'all of Lee County', image: county, source: countySource},
   ward1: ward(1, ward1),
+  ward2: ward(2, ward2),
   ward3: ward(3, ward3),
   ward4: ward(4, ward4),
   ward5: ward(5, ward5),

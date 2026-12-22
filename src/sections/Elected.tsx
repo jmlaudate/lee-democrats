@@ -20,8 +20,14 @@ function Person({person}: {person: Official}) {
       {person.photo ? (
         <img src={person.photo} alt={person.name} loading="lazy" style={portrait} />
       ) : (
-        <Center style={{...portrait, background: 'var(--color-accent)', color: 'var(--color-on-accent)'}}>
-          <Heading level={1} accessibilityLevel={6} color="inherit" aria-hidden>
+        <Center
+          style={{
+            ...portrait,
+            width: person.isOtherParty ? '60%' : '100%',
+            background: person.isOtherParty ? 'var(--color-error)' : 'var(--color-accent)',
+            color: person.isOtherParty ? 'var(--color-on-error)' : 'var(--color-on-accent)',
+          }}>
+          <Heading level={2} accessibilityLevel={6} color="inherit" aria-hidden>
             {initials(person.name)}
           </Heading>
         </Center>
