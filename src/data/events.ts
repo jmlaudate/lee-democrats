@@ -19,5 +19,6 @@ export const nextElection: PartyEvent = {
 export const events: PartyEvent[] = [
   {date: '2027-01-21', title: 'Executive Committee Meeting', time: '6:30 PM', place: 'Party headquarters, 140 N. Steele St.'},
   {date: '2027-01-23', title: 'New volunteer coffee', time: '10:00 AM', place: 'Party headquarters, 140 N. Steele St.', isSample: true},
+  {date: '2027-01-28', title: 'Monthly Party Meeting', time: '6:30 PM', place: 'Location TBD'},
   nextElection,
 ];
