@@ -1,10 +1,12 @@
 import {Button} from '@astryxdesign/core/Button';
 import {Grid} from '@astryxdesign/core/Grid';
 import {Link} from '@astryxdesign/core/Link';
-import {VStack} from '@astryxdesign/core/Stack';
+import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
-import {nextElection, voterLinks} from '../data/site';
+import {nextElection} from '../data/events';
+import {voterLinks} from '../data/site';
+import {DateTile, formatDate} from '../DateTile';
 
 export function Vote() {
   return (
@@ -21,17 +23,24 @@ export function Vote() {
           </VStack>
         ))}
       </Grid>
-      <VStack
-        gap={2}
+      <HStack
+        gap={5}
         padding={6}
+        vAlign="center"
         style={{
           borderRadius: 'var(--radius-container)',
           background: 'var(--color-error)',
           color: 'var(--color-on-error)',
         }}>
-        <Heading level={3} color="inherit">Next Election</Heading>
-        <Text as="p" size="lg" color="inherit">{nextElection}</Text>
-      </VStack>
+        <DateTile date={nextElection.date} />
+        <VStack gap={1}>
+          <Heading level={3} color="inherit">Next Election</Heading>
+          <Text as="p" size="lg" color="inherit">{nextElection.title}</Text>
+          <Text as="p" color="inherit">
+            {formatDate(nextElection.date, {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'})}
+          </Text>
+        </VStack>
+      </HStack>
       <Text as="p" color="inherit">
         Questions about voting in Lee County? The Board of Elections is at 1503 Elm Street, Sanford.{' '}
         <Link href="https://leecountync.gov/departments/elections" color="inherit" hasUnderline target="_blank" rel="noopener">

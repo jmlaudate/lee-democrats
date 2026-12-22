@@ -24,9 +24,6 @@ export const priorities = [
   {title: 'A clean environment', text: 'Air, water and land we can pass on to the next generation.'},
 ];
 
-/** Update this after each election. */
-export const nextElection = 'Sanford City Council Primaries (if needed) – Tuesday, September 14, 2027';
-
 export const voterLinks = [
   {
     title: 'Register to vote',

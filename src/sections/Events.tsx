@@ -4,10 +4,8 @@ import {Link} from '@astryxdesign/core/Link';
 import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
-import {events, isSample} from '../data/events';
-
-const format = (date: string, options: Intl.DateTimeFormatOptions) =>
-  new Date(`${date}T12:00`).toLocaleDateString('en-US', options);
+import {events} from '../data/events';
+import {DateTile, formatDate} from '../DateTile';
 
 export function Events() {
   const now = new Date();
@@ -21,9 +19,9 @@ export function Events() {
             Party meetings and get-togethers are the easiest way to get involved. Come say hello and
             find out what we’re working on.
           </Text>
-          {isSample && (
+          {upcoming.some(event => event.isSample) && (
             <Text as="p" type="supporting" color="secondary">
-              These are sample events, to be replaced with yours.
+              Events marked “Sample” are placeholders, to be replaced with yours.
             </Text>
           )}
         </VStack>
@@ -38,25 +36,11 @@ export function Events() {
             <VStack gap={5} key={event.date}>
               {index > 0 && <Divider />}
               <HStack gap={5} vAlign="center">
-                <VStack
-                  hAlign="center"
-                  style={{
-                    width: '5.5rem',
-                    flex: 'none',
-                    paddingBlock: 'var(--spacing-3)',
-                    borderRadius: 'var(--radius-element)',
-                    background: 'var(--color-accent)',
-                    color: 'var(--color-on-accent)',
-                  }}>
-                  <Text color="inherit" weight="semibold">{format(event.date, {month: 'short'})}</Text>
-                  <Heading level={2} accessibilityLevel={3} color="inherit">
-                    {format(event.date, {day: 'numeric'})}
-                  </Heading>
-                </VStack>
+                <DateTile date={event.date} />
                 <VStack gap={1}>
                   <Heading level={3}>{event.title}</Heading>
-                  <Text>{format(event.date, {weekday: 'long'})}, {event.time}</Text>
-                  <Text color="secondary">{event.place}</Text>
+                  <Text>{formatDate(event.date, {weekday: 'long'})}, {event.time}</Text>
+                  <Text color="secondary">{event.isSample ? `Sample: ${event.place}` : event.place}</Text>
                 </VStack>
               </HStack>
             </VStack>
