@@ -1,5 +1,7 @@
 import akinosho from '../assets/akinosho.jpg';
+import joyce from '../assets/joyce.jpg';
 import laudate from '../assets/laudate.jpg';
+import lovick from '../assets/lovick.jpg';
 import petty from '../assets/petty.jpg';
 import reives from '../assets/reives.jpg';
 import rhodes from '../assets/rhodes.jpg';
@@ -12,9 +14,9 @@ const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}
 
 export const commissioners: Official[] = [
   {name: 'Robert Reives Sr.', role: 'Chair, District 1', photo: reives, contact: roster},
-  {name: 'Mark Lovick', role: 'Vice Chair', contact: roster},
+  {name: 'Mark Lovick', role: 'Vice Chair', photo: lovick, contact: roster},
   {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster},
-  {name: 'Bob Joyce', role: 'At-large', contact: roster},
+  {name: 'Bob Joyce', role: 'At-large', photo: joyce, contact: roster},
 ];
 
 export const council: Official[] = [
