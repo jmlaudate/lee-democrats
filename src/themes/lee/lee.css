@@ -170,8 +170,8 @@
     --_astryx-pre-tempo-duration-slow: 700ms;
     --_astryx-pre-tempo-duration-slow-max: 935ms;
     --_astryx-motion-tempo: 1;
-    --font-family-body: "Archivo Variable", Archivo, Arial, sans-serif;
-    --font-family-heading: "Archivo Variable", Archivo, Arial, sans-serif;
+    --font-family-body: "Red Hat Text Variable", Arial, sans-serif;
+    --font-family-heading: "Red Hat Display Variable", Arial, sans-serif;
     --font-family-code: ui-monospace, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     --color-syntax-keyword: light-dark(#6b187c, #efa8ff);
     --color-syntax-string: light-dark(#0b5615, #a4d6a3);
@@ -340,10 +340,10 @@
     --color-icon-gray: light-dark(#474747, #9e9e9e);
     --color-text-gray: light-dark(#1b1b1b, #d4d4d4);
     --radius-none: 0px;
-    --radius-inner: 0px;
-    --radius-element: 0px;
-    --radius-container: 0px;
-    --radius-page: 0px;
+    --radius-inner: 8px;
+    --radius-element: 12px;
+    --radius-container: 20px;
+    --radius-page: 28px;
     --radius-chat: 28px;
     --radius-full: 9999px;
     --shadow-low: 0 2px 4px light-dark(oklch(0 0 0 / 5%), oklch(0 0 0 / 25%)), 0 4px 8px light-dark(oklch(0 0 0 / 10%), oklch(0 0 0 / 40%)), inset 0 0 0 1px light-dark(transparent, oklch(1 0 0 / 8%));
@@ -374,14 +374,14 @@
 
   .astryx-heading[data-level="1"] {
     font-family: var(--font-family-heading);
-    font-size: clamp(2.5rem, 5.4vw, 5rem);
+    font-size: clamp(2.75rem, 6vw, 5.5rem);
     font-weight: 800;
     line-height: 0.98;
   }
 
   .astryx-heading[data-level="2"] {
     font-family: var(--font-family-heading);
-    font-size: clamp(2rem, 3.6vw, 3.25rem);
+    font-size: clamp(2.125rem, 4vw, 3.5rem);
     font-weight: 800;
     line-height: 1.04;
   }
@@ -434,9 +434,8 @@
   }
 
   .astryx-heading {
-    font-stretch: 118%;
     font-weight: 800;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
   }
 
   .astryx-text[data-type="body"] {
@@ -687,7 +686,7 @@
   }
 
   .astryx-top-nav {
-    padding-inline: max(5vw, 20px);
+    padding-inline: max(5vw, 12px);
   }
 
   .astryx-top-nav-item {
@@ -820,8 +819,8 @@
     --text-display-3-size: var(--font-size-3xl);
     --text-display-3-weight: var(--font-weight-normal);
     --text-display-3-leading: 1.4667;
-    --font-family-body: "Archivo Variable", Archivo, Arial, sans-serif;
-    --font-family-heading: "Archivo Variable", Archivo, Arial, sans-serif;
+    --font-family-body: "Red Hat Text Variable", Arial, sans-serif;
+    --font-family-heading: "Red Hat Display Variable", Arial, sans-serif;
     --font-family-code: ui-monospace, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   }
   }

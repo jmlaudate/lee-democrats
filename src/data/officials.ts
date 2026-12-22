@@ -20,9 +20,9 @@ export const commissioners: Official[] = [
 export const council: Official[] = [
   {name: 'Rebecca Wyhof Salmon', role: 'Mayor', photo: salmon, contact: city(85)},
   {name: 'Byron Buckels', role: 'Mayor Pro Tem, Ward 4', contact: 'https://www.sanfordnc.net/313/City-Council'},
+  {name: 'Linda Rhodes', role: 'At-large', photo: rhodes, contact: city(171)},
+  {name: 'Walter Ferguson', role: 'At-large', contact: city(79)},
   {name: 'Mark Akinosho', role: 'Ward 1', photo: akinosho, contact: city(170)},
   {name: 'Chris Petty', role: 'Ward 3', photo: petty, contact: city(83)},
   {name: 'Jean Dabbs', role: 'Ward 5', contact: city(177)},
-  {name: 'Linda Rhodes', role: 'At-large', photo: rhodes, contact: city(171)},
-  {name: 'Walter Ferguson', role: 'At-large', contact: city(79)},
 ];

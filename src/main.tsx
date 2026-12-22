@@ -1,6 +1,7 @@
 import '@astryxdesign/core/reset.css';
 import '@astryxdesign/core/astryx.css';
-import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/red-hat-display/wght.css';
+import '@fontsource-variable/red-hat-text/wght.css';
 import './themes/lee/lee.css';
 import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';

@@ -7,11 +7,11 @@ import photo from '../assets/hero.jpg';
 export function Hero() {
   return (
     <Section variant="brand" padding={0}>
-      <HStack wrap="wrap">
+      <HStack wrap="wrap" vAlign="center" gap={8} style={{paddingBlock: 'clamp(2.5rem, 5vw, 4.5rem)', paddingInline: 'max(5vw, var(--spacing-5))'}}>
         <VStack
           gap={6}
           justify="center"
-          style={{flex: '1 1 26rem', minWidth: 0, paddingBlock: 'clamp(3rem, 7vw, 7rem)', paddingInline: 'max(5vw, var(--spacing-5)) clamp(1.25rem, 4vw, 4rem)'}}>
+          style={{flex: '1 1 min(100%, 24rem)', minWidth: 0}}>
           <Heading level={1} color="inherit" textWrap="balance">
             Opportunity for all of Lee County
           </Heading>
@@ -27,7 +27,7 @@ export function Hero() {
         <img
           src={photo}
           alt="Eight Lee County Democrats standing together in front of the North Carolina state seal"
-          style={{flex: '1.35 1 26rem', minWidth: 0, width: '100%', maxHeight: '46rem', aspectRatio: '4 / 3', objectFit: 'cover'}}
+          style={{flex: '1.35 1 min(100%, 24rem)', minWidth: 0, width: '100%', maxHeight: '46rem', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 'var(--radius-container)'}}
         />
       </HStack>
     </Section>

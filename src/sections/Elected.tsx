@@ -6,7 +6,7 @@ import {Heading, Text} from '@astryxdesign/core/Text';
 import {Band} from '../Band';
 import {commissioners, council, type Official} from '../data/officials';
 
-const portrait = {width: '100%', aspectRatio: '7 / 8', objectFit: 'cover'} as const;
+const portrait = {width: '100%', aspectRatio: '7 / 8', objectFit: 'cover', borderRadius: 'var(--radius-container)'} as const;
 
 const initials = (name: string) => {
   const words = name.split(' ').filter(word => word !== 'Sr.');

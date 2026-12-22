@@ -44,6 +44,7 @@ export function Events() {
                     width: '5.5rem',
                     flex: 'none',
                     paddingBlock: 'var(--spacing-3)',
+                    borderRadius: 'var(--radius-element)',
                     background: 'var(--color-accent)',
                     color: 'var(--color-on-accent)',
                   }}>

@@ -92,8 +92,8 @@ export const leeTheme = {
     "--_astryx-pre-tempo-duration-slow": "700ms",
     "--_astryx-pre-tempo-duration-slow-max": "935ms",
     "--_astryx-motion-tempo": "1",
-    "--font-family-body": "\"Archivo Variable\", Archivo, Arial, sans-serif",
-    "--font-family-heading": "\"Archivo Variable\", Archivo, Arial, sans-serif",
+    "--font-family-body": "\"Red Hat Text Variable\", Arial, sans-serif",
+    "--font-family-heading": "\"Red Hat Display Variable\", Arial, sans-serif",
     "--font-family-code": "ui-monospace, \"SF Mono\", Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
     "--color-syntax-keyword": "light-dark(#6b187c, #efa8ff)",
     "--color-syntax-string": "light-dark(#0b5615, #a4d6a3)",
@@ -262,10 +262,10 @@ export const leeTheme = {
     "--color-icon-gray": "light-dark(#474747, #9e9e9e)",
     "--color-text-gray": "light-dark(#1b1b1b, #d4d4d4)",
     "--radius-none": "0px",
-    "--radius-inner": "0px",
-    "--radius-element": "0px",
-    "--radius-container": "0px",
-    "--radius-page": "0px",
+    "--radius-inner": "8px",
+    "--radius-element": "12px",
+    "--radius-container": "20px",
+    "--radius-page": "28px",
     "--radius-chat": "28px",
     "--radius-full": "9999px",
     "--shadow-low": "0 2px 4px light-dark(oklch(0 0 0 / 5%), oklch(0 0 0 / 25%)), 0 4px 8px light-dark(oklch(0 0 0 / 10%), oklch(0 0 0 / 40%)), inset 0 0 0 1px light-dark(transparent, oklch(1 0 0 / 8%))",
@@ -290,13 +290,13 @@ export const leeTheme = {
     "heading": {
       "level:1": {
         "fontFamily": "var(--font-family-heading)",
-        "fontSize": "clamp(2.5rem, 5.4vw, 5rem)",
+        "fontSize": "clamp(2.75rem, 6vw, 5.5rem)",
         "fontWeight": "800",
         "lineHeight": "0.98"
       },
       "level:2": {
         "fontFamily": "var(--font-family-heading)",
-        "fontSize": "clamp(2rem, 3.6vw, 3.25rem)",
+        "fontSize": "clamp(2.125rem, 4vw, 3.5rem)",
         "fontWeight": "800",
         "lineHeight": "1.04"
       },
@@ -341,9 +341,8 @@ export const leeTheme = {
         "lineHeight": "var(--text-display-3-leading)"
       },
       "base": {
-        "fontStretch": "118%",
         "fontWeight": "800",
-        "letterSpacing": "-0.02em"
+        "letterSpacing": "-0.025em"
       }
     },
     "text": {
@@ -570,7 +569,7 @@ export const leeTheme = {
     },
     "top-nav": {
       "base": {
-        "paddingInline": "max(5vw, 20px)"
+        "paddingInline": "max(5vw, 12px)"
       }
     },
     "top-nav-item": {
@@ -629,12 +628,12 @@ export const leeTheme = {
         "ratio": 1.2
       },
       "body": {
-        "family": "Archivo Variable",
-        "fallbacks": "Archivo, Arial, sans-serif"
+        "family": "Red Hat Text Variable",
+        "fallbacks": "Arial, sans-serif"
       },
       "heading": {
-        "family": "Archivo Variable",
-        "fallbacks": "Archivo, Arial, sans-serif"
+        "family": "Red Hat Display Variable",
+        "fallbacks": "Arial, sans-serif"
       },
       "code": {
         "family": "ui-monospace",
@@ -643,7 +642,7 @@ export const leeTheme = {
     },
     "radius": {
       "base": 4,
-      "multiplier": 0
+      "multiplier": 1
     },
     "motion": {
       "fast": 125,

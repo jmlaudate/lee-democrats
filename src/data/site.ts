@@ -44,3 +44,22 @@ export const voterLinks = [
     href: 'https://www.ncsbe.gov/voting/voter-id',
   },
 ];
+
+/** Longer versions of the priorities, for the About page. */
+export const positions = [
+  {title: 'Economic opportunity', text: 'We want good-paying jobs, room to advance and a local economy that rewards hard work, so people can put down roots here.'},
+  {title: 'Quality education', text: 'We support strong public education for everyone, from early childhood through higher education.'},
+  {title: 'Accessible health care', text: 'Families need care they can reach and afford to live with dignity and security.'},
+  {title: 'Affordable housing', text: 'Safe homes at prices people can pay give families the stability to pursue their goals.'},
+  {title: 'Environmental sustainability', text: 'We want to protect the air, water and land that Lee County depends on.'},
+  {title: 'Equality and inclusion', text: 'We work to bring underrepresented voices into the decisions that affect them.'},
+];
+
+export const volunteerRoles = [
+  {title: 'Greet voters at the polls', text: 'Say hello and hand out candidate literature.'},
+  {title: 'Canvass and make calls', text: 'Talk with neighbors at the door or by phone.'},
+  {title: 'Register new voters', text: 'Help people get on the rolls before the deadline.'},
+  {title: 'Work at headquarters', text: 'Organize the office and coordinate with candidates.'},
+  {title: 'Create social media content', text: 'Share what the party is doing around the county.'},
+  {title: 'Raise money', text: 'Help fund the work and local campaigns.'},
+];

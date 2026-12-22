@@ -1,10 +1,12 @@
 import {Grid} from '@astryxdesign/core/Grid';
 import {Link} from '@astryxdesign/core/Link';
-import {VStack} from '@astryxdesign/core/Stack';
+import {Icon} from '@astryxdesign/core/Icon';
+import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Text} from '@astryxdesign/core/Text';
 import logo from '../assets/logo.png';
 import {Band} from '../Band';
 import {nav, site} from '../data/site';
+import {FacebookIcon, InstagramIcon} from '../SocialIcons';
 
 export function Footer() {
   return (
@@ -23,8 +25,14 @@ export function Footer() {
         </VStack>
         <VStack gap={1}>
           <Text weight="bold">Follow us</Text>
-          <Link href={site.facebook} color="primary" target="_blank" rel="noopener">Facebook</Link>
-          <Link href={site.instagram} color="primary" target="_blank" rel="noopener">Instagram</Link>
+          <HStack gap={2} vAlign="center">
+            <Icon icon={FacebookIcon} />
+            <Link href={site.facebook} color="primary" target="_blank" rel="noopener">Facebook</Link>
+          </HStack>
+          <HStack gap={2} vAlign="center">
+            <Icon icon={InstagramIcon} />
+            <Link href={site.instagram} color="primary" target="_blank" rel="noopener">Instagram</Link>
+          </HStack>
         </VStack>
       </Grid>
       <Text type="supporting" color="secondary">
