@@ -1,0 +1,28 @@
+import akinosho from '../assets/akinosho.jpg';
+import laudate from '../assets/laudate.jpg';
+import petty from '../assets/petty.jpg';
+import reives from '../assets/reives.jpg';
+import rhodes from '../assets/rhodes.jpg';
+import salmon from '../assets/salmon.jpg';
+
+export type Official = {name: string; role: string; photo?: string; contact: string};
+
+const roster = 'https://leecountync.gov/government/board_of_commissions/comm_roster.php';
+const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}`;
+
+export const commissioners: Official[] = [
+  {name: 'Robert Reives Sr.', role: 'Chair, District 1', photo: reives, contact: roster},
+  {name: 'Mark Lovick', role: 'Vice Chair', contact: roster},
+  {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster},
+  {name: 'Bob Joyce', role: 'At-large', contact: roster},
+];
+
+export const council: Official[] = [
+  {name: 'Rebecca Wyhof Salmon', role: 'Mayor', photo: salmon, contact: city(85)},
+  {name: 'Byron Buckels', role: 'Mayor Pro Tem, Ward 4', contact: 'https://www.sanfordnc.net/313/City-Council'},
+  {name: 'Mark Akinosho', role: 'Ward 1', photo: akinosho, contact: city(170)},
+  {name: 'Chris Petty', role: 'Ward 3', photo: petty, contact: city(83)},
+  {name: 'Jean Dabbs', role: 'Ward 5', contact: city(177)},
+  {name: 'Linda Rhodes', role: 'At-large', photo: rhodes, contact: city(171)},
+  {name: 'Walter Ferguson', role: 'At-large', contact: city(79)},
+];

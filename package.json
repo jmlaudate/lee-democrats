@@ -2,9 +2,11 @@
   "name": "lee-democrats",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "theme": "astryx theme build src/themes/lee/leeTheme.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
   },
   "keywords": [],
   "author": "",
@@ -13,6 +15,20 @@
     "@astryxdesign/cli": "^0.7.32",
     "@astryxdesign/core": "^0.7.32",
     "@astryxdesign/theme-neutral": "^0.7.32",
-    "@stylexjs/stylex": "^0.19.2"
-  }
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@heroicons/react": "^2.2.0",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true,
+  "type": "module"
 }
