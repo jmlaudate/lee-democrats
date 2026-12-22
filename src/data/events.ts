@@ -13,7 +13,7 @@ export const nextElection: PartyEvent = {
   date: '2027-09-14',
   title: 'Sanford City Council Primaries (if needed)',
   time: 'polls open 6:30 AM to 7:30 PM',
-  place: 'Your polling place',
+  place: 'Polling place TBD',
 };
 
 export const events: PartyEvent[] = [
