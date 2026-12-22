@@ -1,6 +1,8 @@
 import akinosho from '../assets/akinosho.jpg';
 import buckels from '../assets/buckels.jpg';
 import dabbs from '../assets/dabbs.jpg';
+import district1 from '../assets/district-1.png';
+import district4 from '../assets/district-4.png';
 import ferguson from '../assets/ferguson.jpg';
 import joyce from '../assets/joyce.jpg';
 import laudate from '../assets/laudate.jpg';
@@ -10,15 +12,15 @@ import reives from '../assets/reives.jpg';
 import rhodes from '../assets/rhodes.jpg';
 import salmon from '../assets/salmon.jpg';
 
-export type Official = {name: string; role: string; photo?: string; contact: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number};
+export type Official = {name: string; role: string; photo?: string; contact: string; /** Year the current term ends. The line is hidden until it is known. */ termExpires?: number; /** District number and its highlighted map, for the map pop-up. */ districtMap?: {district: number; image: string}};
 
 const roster = 'https://leecountync.gov/government/board_of_commissions/comm_roster.php';
 const city = (id: number) => `https://www.sanfordnc.net/directory.aspx?EID=${id}`;
 
 export const commissioners: Official[] = [
-  {name: 'Robert Reives Sr.', role: 'Chair, District 1', photo: reives, contact: roster, termExpires: 2030},
+  {name: 'Robert Reives Sr.', role: 'Chair, District 1', photo: reives, contact: roster, termExpires: 2030, districtMap: {district: 1, image: district1}},
   {name: 'Mark Lovick', role: 'Vice Chair', photo: lovick, contact: roster, termExpires: 2028},
-  {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster, termExpires: 2030},
+  {name: 'Jamey Laudate', role: 'District 4', photo: laudate, contact: roster, termExpires: 2030, districtMap: {district: 4, image: district4}},
   {name: 'Bob Joyce', role: 'At-large', photo: joyce, contact: roster, termExpires: 2028},
 ];
 
