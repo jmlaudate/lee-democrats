@@ -21,7 +21,14 @@ export function Vote() {
           </VStack>
         ))}
       </Grid>
-      <VStack gap={2}>
+      <VStack
+        gap={2}
+        padding={6}
+        style={{
+          borderRadius: 'var(--radius-container)',
+          background: 'var(--color-error)',
+          color: 'var(--color-on-error)',
+        }}>
         <Heading level={3} color="inherit">Next Election</Heading>
         <Text as="p" size="lg" color="inherit">{nextElection}</Text>
       </VStack>
