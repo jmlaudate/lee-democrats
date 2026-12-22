@@ -3,6 +3,7 @@ import {Grid} from '@astryxdesign/core/Grid';
 import {Link} from '@astryxdesign/core/Link';
 import {HStack, VStack} from '@astryxdesign/core/Stack';
 import {Heading, Text} from '@astryxdesign/core/Text';
+import {AddToCalendar} from '../AddToCalendar';
 import {Band} from '../Band';
 import {events} from '../data/events';
 import {DateTile, formatDate} from '../DateTile';
@@ -36,6 +37,7 @@ export function Events() {
                   <Heading level={3}>{event.title}</Heading>
                   <Text>{formatDate(event.date, {weekday: 'long'})}, {event.time}</Text>
                   <Text color="secondary">{event.place}</Text>
+                  <AddToCalendar event={event} />
                 </VStack>
               </HStack>
             </VStack>
